@@ -15,6 +15,22 @@ Group bullets under the categories that apply: Added, Changed, Deprecated, Remov
 
 Use one heading per change: `## YYYY-MM-DD — title`. Under it, keep only the subsections that have items. End with a Why line.
 
+## 2026-12-29 — Round 2: generated Role block, global hook migration, and agent-task form
+
+### Added
+
+- [`.github/ISSUE_TEMPLATE/agent-task.yml`](.github/ISSUE_TEMPLATE/agent-task.yml): structured `exec:` queue issue form.
+
+### Changed
+
+- [`AGENTS.md`](AGENTS.md): switched `## Role` + `### Routing` to generated markers sourced from `grok-bot-stack/docs/herdr-space-map.md`.
+
+### Removed
+
+- `.grok/config.toml`: superseded by the verified global `PreToolUse` hook (`~/.grok/hooks/pre-tool-guard.json` -> `grok-bot-stack/hooks/pre-tool-guard.sh`).
+
+**Why:** Axel approved Round 2 of the agent setup unification on 2026-12-29.
+
 ## 2026-12-29 — Shared agent rulebook and permission guard
 
 ### Added

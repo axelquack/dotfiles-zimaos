@@ -1,0 +1,47 @@
+name: Agent Task
+description: Queue a task for Grok Build (cloud PR) or a Herdr agent pane on haumea
+labels: ["exec:grok-build"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: Clear, concrete description of what needs to be done.
+    validations:
+      required: true
+  - type: dropdown
+    id: executor
+    attributes:
+      label: Executor
+      description: "Default label applied by this form is `exec:grok-build`. If this task needs LAN/host access, swap the label in the sidebar to `exec:herdr-dotfiles-zimaos`."
+      options:
+        - "exec:grok-build (pure repo PR, no LAN)"
+        - "exec:herdr-dotfiles-zimaos (haumea Herdr pane)"
+    validations:
+      required: true
+  - type: dropdown
+    id: needs_lan
+    attributes:
+      label: Needs LAN or host access?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
+  - type: dropdown
+    id: needs_axel_approval
+    attributes:
+      label: Needs Axel approval?
+      description: "If Yes, add the `waiting-on-axel` label; Shepherd will hold dispatch until Axel removes it."
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance criteria
+      description: How to verify the task is complete.
+    validations:
+      required: true
