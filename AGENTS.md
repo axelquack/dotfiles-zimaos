@@ -22,6 +22,13 @@ This repository is the shell dotfiles for ZimaOS: an interactive bash setup, a l
 - Hosts, devices, VMs, and containers.
 - Other repositories. Do not edit agent-platform from this tree. Its handoff folder is handled separately.
 
+
+### Routing
+
+- **Grok Build (cloud agents):** pure repo work needing no LAN access, delivered as a PR (`exec:grok-build`).
+- **Herdr on `haumea`:** anything touching hosts, VMs, Home Assistant, NAS, or LAN-only services (`exec:herdr-dotfiles-zimaos`).
+- **Shared rulebook:** [`grok-bot-stack/docs/agent-rules.md`](https://github.com/axelquack/grok-bot-stack/blob/master/docs/agent-rules.md) (hard limits mirrored in `.grok/config.toml`).
+
 ## Start here
 
 Read in this order:
