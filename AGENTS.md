@@ -7,6 +7,22 @@ Lead bot: Frida / Visibility: public / Default branch: main / Push: PR only
 <!-- BEGIN generated:role -->
 ## Role
 
+### Project
+
+This repository is the shell dotfiles for ZimaOS: an interactive bash setup, a login script that sources it, and a wget rc. It holds those files. It does not apply them.
+
+### This agent owns
+
+- `.bashrc`, `.bash_profile`, and `.wgetrc`.
+- The docs for those files, including the vi and nano limits.
+- The public repo-standard files in the file map.
+
+### Out of scope & handoff
+
+- Applying the dotfiles, opening a shell on a ZimaOS host, or changing a live home directory. The install steps in `README.md` are for a person at the machine.
+- Hosts, devices, VMs, and containers.
+- Other repositories. Do not edit agent-platform from this tree. Its handoff folder is handled separately.
+
 ### Routing
 
 - **Grok Build (cloud agents):** pure repo work needing no LAN access, delivered as a PR (`exec:grok-build`).
